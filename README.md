@@ -23,7 +23,7 @@ Using controlled corpus-swap experiments across **PubMedQA** and **MedMCQA**, th
 ### System Architecture
 
 <div align="center">
-  <img src="./assets/architecture.svg" alt="BioTrust-RAG Evaluation Pipeline" width="100%" />
+  <img src="./assets/architecture.svg?v=2" alt="BioTrust-RAG Evaluation Pipeline" width="100%" />
 </div>
 
 ---
